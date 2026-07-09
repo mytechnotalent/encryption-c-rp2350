@@ -1,0 +1,9 @@
+{
+  "format": "ouroboros-hardened-demo-v1",
+  "memory_kib": 64,
+  "iterations": 3,
+  "parallelism": 1,
+  "salt_hex": "61c79f39c6d5bd256c59524d75431240",
+  "nonce_hex": "42d1496e3314e4d917f1a6078978583a2222270b586fac6e",
+  "ciphertext_and_tag_hex": "52935ce511c7224c2c6ff8061ffdd9ab9ae15ad3eda3188b33de9c5218ab955ca1150d722ba55432e3f1e3f3173a0b2e08be1e728454cc8c70d9f86d2ad48edf"
+}
